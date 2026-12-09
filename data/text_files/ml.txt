@@ -1,0 +1,14 @@
+Machine learning (ML) is a branch of artificial intelligence where computers learn patterns from data to make predictions or decisions without being explicitly programmed for every rule. Instead of writing rigid if/then instructions, you give an algorithm examples and let it build a model that generalizes to new, unseen data.
+
+How It Works
+
+• Data: You start with examples—like numbers, text, images, or audio—and clean or prepare them so the model can learn reliably.
+• Algorithm & Training: You pick a learning algorithm, feed it training data, and let it spot patterns and adjust itself to reduce errors.
+• Evaluation & Prediction: You test the trained model on fresh data to see how accurate it is before using it on real-world inputs.
+
+Main Types of Machine Learning
+
+• Supervised Learning: Learns from labeled data (inputs paired with known answers). Common tasks include classification (sorting into categories, like spam vs. not spam) and regression (predicting a number, like rainfall or house prices).
+• Unsupervised Learning: Looks for hidden structure in unlabeled data, such as clustering similar customers or items into groups.
+• Reinforcement Learning: Learns by trial and error, earning rewards or penalties for actions taken in an environment (used in games and robotics).
+• Semi-Supervised & Self-Supervised Learning: Combines a small amount of labeled data with lots of unlabeled data, or creates learning signals directly from the data itself.
